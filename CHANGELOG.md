@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.1]
+
 ### Changed
 
 - Development and tests use bb 0.52.0 and its plugin SDK 0.6.255, with the same behavior for users. The proxy test's HTTP stub implements the `experimental_caller` member that SDK 0.6.255 requires, so the daily bb compatibility check passes again.
