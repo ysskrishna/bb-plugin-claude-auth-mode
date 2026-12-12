@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Development and tests use bb 0.52.0 and its plugin SDK 0.6.255, with the same behavior for users. The proxy test's HTTP stub implements the `experimental_caller` member that SDK 0.6.255 requires, so the daily bb compatibility check passes again.
 - The marketplace listing guide now describes self-publishing from releases; the registry pull request and range-bump steps were removed.
 - The README now installs from GitHub with a version range so `bb plugin update` takes new releases and keeps settings; an exact tag is pinned.
 
