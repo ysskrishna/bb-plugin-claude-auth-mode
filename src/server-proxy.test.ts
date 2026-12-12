@@ -22,6 +22,9 @@ function setup(overrides: Partial<ProxyDeps> = {}) {
       http: {
         route: (_m, path, handler, opts) => void routes.set(path, { handler: handler as never, auth: opts?.auth }),
         experimental_websocket: () => {},
+        experimental_caller: () => {
+          throw new Error("experimental_caller is not used by the proxy");
+        },
       },
       log: { debug() {}, info() {}, warn() {}, error() {} },
     },
