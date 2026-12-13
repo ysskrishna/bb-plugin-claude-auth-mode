@@ -42,5 +42,5 @@ jobs:
     with:
       bb-version: minimum
       checks: npm run e2e:smoke
-      codex-version: latest
+      codex-version: 0.177.4
       apt-packages: lsof procps
