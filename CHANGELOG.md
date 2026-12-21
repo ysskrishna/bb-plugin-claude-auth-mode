@@ -7,9 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-22
+
 ### Added
 
 - Add Context7 and DeepWiki documentation badges to the README.
+
+### Changed
+
+- Pin the Codex CLI used in compatibility checks so the tests do not pick up a partially published version.
 
 ## [0.2.1]
 
