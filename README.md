@@ -3,6 +3,8 @@
 [![CI](https://github.com/ysskrishna/bb-plugin-claude-auth-mode/actions/workflows/ci.yml/badge.svg)](https://github.com/ysskrishna/bb-plugin-claude-auth-mode/actions/workflows/ci.yml)
 [![GitHub release](https://img.shields.io/github/v/release/ysskrishna/bb-plugin-claude-auth-mode?label=release)](https://github.com/ysskrishna/bb-plugin-claude-auth-mode/releases)
 [![BB Marketplace](https://img.shields.io/badge/BB-Marketplace-181717)](https://getbb.app/marketplace/claude-auth-mode)
+[![Context7](https://img.shields.io/badge/Context7-docs-18181B)](https://context7.com/ysskrishna/bb-plugin-claude-auth-mode)
+[![Ask DeepWiki](https://img.shields.io/badge/DeepWiki-ask-18181B)](https://deepwiki.com/ysskrishna/bb-plugin-claude-auth-mode)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 [![Author site](https://img.shields.io/badge/author-ysskrishna.space-informational)](https://ysskrishna.space)
 
