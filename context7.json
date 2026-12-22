@@ -4,15 +4,7 @@
   "public_key": "pk_VesXVq9WjBT8ecKU9XIZz",
   "projectTitle": "BB Plugin Claude Auth Mode",
   "description": "BB plugin: choose your Claude subscription or a named Anthropic API key per project and per thread for Claude Code.",
-  "excludeFolders": [
-    "archive",
-    "archived",
-    "old",
-    "deprecated",
-    "legacy",
-    "tests",
-    ".github"
-  ],
+  "excludeFolders": ["archive", "archived", "old", "deprecated", "legacy", "tests", ".github"],
   "excludeFiles": [
     "CHANGELOG.md",
     "changelog.md",
